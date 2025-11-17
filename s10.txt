@@ -1,0 +1,51 @@
+name = input("Enter name: ")
+n = int(input("Enter how many times: "))
+
+for i in range(n):
+    print(name)
+
+
+
+name = input("Enter name: ")
+n = int(input("Enter how many times: "))
+
+i = 0
+while i < n:
+    print(name)
+    i += 1
+
+
+2]
+
+try:
+    a = int(input("Enter numerator: "))
+    b = int(input("Enter denominator: "))
+    result = a / b
+    print("Result:", result)
+
+except ZeroDivisionError:
+    print("Error: Division by zero is not allowed.")
+
+
+
+3]
+
+import time
+from datetime import datetime
+
+for i in range(10):
+    print("Current Time:", datetime.now().strftime("%H:%M:%S"))
+    time.sleep(10)   # wait for 10 seconds
+
+
+4]
+
+
+filename = input("Enter filename: ")
+
+with open(filename, "r") as file:
+    for line in file:
+        words = line.split()
+        print("Line:", line.strip())
+        print("Word Count:", len(words))
+        print()

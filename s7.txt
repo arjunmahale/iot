@@ -1,0 +1,17 @@
+void setup()
+{
+Serial.begin(9600); // initialize serial communication at 9600 bits per
+second:
+pinMode(12,OUTPUT);
+}
+void loop()
+{
+// read the input on analog pin 0:
+int LDR_Value = analogRead(A0);
+if(LDR_Value < 500)
+{
+digitalWrite(12,HIGH); // Turn ON LED
+}
+else
+digitalWrite(12,LOW); // Turn OFF LED
+}

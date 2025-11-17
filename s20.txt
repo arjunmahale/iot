@@ -1,0 +1,51 @@
+name = input("Enter your name: ")
+print("Hello", name + "!")
+
+
+2]
+
+a = float(input("Enter first number: "))
+b = float(input("Enter second number: "))
+
+print("Sum =", a + b)
+print("Difference =", a - b)
+print("Product =", a * b)
+
+if b != 0:
+    print("Division =", a / b)
+else:
+    print("Division = Not possible (divide by zero)")
+
+
+3]
+
+text = input("Enter a string: ")
+
+words = text.split()
+characters = len(text)
+
+print("Word Count =", len(words))
+print("Character Count =", characters)
+
+
+
+4]
+
+shape = input("Enter shape (rectangle/triangle/circle): ").lower()
+
+if shape == "rectangle":
+    l = float(input("Enter length: "))
+    w = float(input("Enter width: "))
+    print("Area of Rectangle =", l * w)
+
+elif shape == "triangle":
+    b = float(input("Enter base: "))
+    h = float(input("Enter height: "))
+    print("Area of Triangle =", 0.5 * b * h)
+
+elif shape == "circle":
+    r = float(input("Enter radius: "))
+    print("Area of Circle =", 3.14159 * r * r)
+
+else:
+    print("Invalid shape entered.")
